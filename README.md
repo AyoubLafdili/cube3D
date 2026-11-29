@@ -15,11 +15,14 @@
 
 <div align="center">
 
-<!-- DEMO VIDEO: replace this comment with your video.
-     Easiest way: edit README.md on github.com and drag your .mp4 here.
-     GitHub uploads it and inserts a link that plays inline. -->
+**Mandatory: textured walls, floor and ceiling colors, WASD movement**
 
-*Demo video coming soon.*
+[Screencast From 2026-11-29 02-42-09.webm](https://github.com/user-attachments/assets/5ff1e539-5f17-4a2d-bc33-af0be1023bf1)
+
+**Bonus: minimap, doors, animated sprite, mouse look and wall collisions**
+
+[Screencast From 2026-11-29 02-39-25.webm](https://github.com/user-attachments/assets/2bef6d76-f592-4e5c-b0f6-b118072bd709)
+
 
 </div>
 
