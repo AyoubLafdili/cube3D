@@ -41,9 +41,9 @@ static bool	has_alien(char **colors)
 
 static long	get_color(char **colors)
 {
-	uint32_t		r;
-	uint32_t		g;
-	uint32_t		b;
+	long			r;
+	long			g;
+	long			b;
 
 	r = ft_atol(colors[0]);
 	if (r < 0 || r > UCHAR_MAX)

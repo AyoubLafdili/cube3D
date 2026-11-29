@@ -30,7 +30,15 @@ B_INCLUDE = -Ibonus/include $(LIB_INCLUDE)
 GREEN = \033[32m
 END = \033[0m
 
-LINKIN_LIB = -L$(LIBFT_DIR) -lft -L$(MLX_DIR) -lMLX42 -L/Users/$(USER)/.brew/opt/glfw/lib -lglfw
+UNAME_S := $(shell uname -s)
+
+ifeq ($(UNAME_S), Darwin)
+	GLFW_LIB = -L/Users/$(USER)/.brew/opt/glfw/lib -lglfw
+else
+	GLFW_LIB = -lglfw -ldl -pthread -lm
+endif
+
+LINKIN_LIB = -L$(LIBFT_DIR) -lft $(MLX_DIR)/libmlx42.a $(GLFW_LIB)
 
 M_SRC = mandatory/src/main.c \
 		mandatory/src/parse/ft_parse.c \
