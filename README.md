@@ -15,11 +15,13 @@
 
 <div align="center">
 
-<!-- DEMO VIDEO: replace this comment with your video.
-     Easiest way: edit README.md on github.com and drag your .mp4 here.
-     GitHub uploads it and inserts a link that plays inline. -->
+**Mandatory: textured walls, floor and ceiling colors, WASD movement**
 
-*Demo video coming soon.*
+<!-- drag mandatory .mp4 here -->
+
+**Bonus: minimap, doors, animated sprite, mouse look and wall collisions**
+
+<!-- drag bonus .mp4 here -->
 
 </div>
 
